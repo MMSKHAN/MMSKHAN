@@ -1,7 +1,7 @@
-Hello, I’m Muhammad Saud! I’m a passionate developer focused on Blockchain, Web 3.0, AI, and IoT. I love creating decentralized systems and exploring how innovative technologies can shape the future.
+Hello, I’m Muhammad Saud! I’m a passionate developer focused on Web Development, Backend Systems, Blockchain, Web 3.0, AI, and IoT. I love creating centralized and decentralized systems and exploring how innovative technologies can shape the future.
 
 🔭 I’m currently working on:
-Integrating Blockchain with AI and IoT to develop smarter, more secure, and decentralized applications (DApps). I’m also building smart contract solutions on platforms like Ethereum.
+Building modern web applications with robust backend APIs, integrating Blockchain with AI and IoT to develop smarter, more secure decentralized applications (DApps), and writing smart contract solutions on platforms like Ethereum.
 
 👯 I’m looking to collaborate on:
 Projects that bridge Blockchain and AI, especially those that focus on Web 3.0 and creating trustless systems. Also, if you’re working on anything related to IoT, I’d love to collaborate!
