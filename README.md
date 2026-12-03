@@ -1,19 +1,19 @@
-Hello, I’m Muhammad Saud! I’m a passionate developer focused on Web Development, Backend Systems, Blockchain, Web 3.0, AI, and IoT. I love creating centralized and decentralized systems and exploring how innovative technologies can shape the future.
+Hello, I’m Muhammad Saud! I’m a passionate developer focused on Web Development, Backend Systems, Blockchain, Web 3.0, AI, IoT, and Spatial Computing (VR, XR, AR, and the Metaverse). I love creating centralized, decentralized, and immersive systems and exploring how innovative technologies can shape the future.
 
 🔭 I’m currently working on:
-Building modern web applications with robust backend APIs, integrating Blockchain with AI and IoT to develop smarter, more secure decentralized applications (DApps), and writing smart contract solutions on platforms like Ethereum.
+Building modern web applications with robust backend APIs, integrating Blockchain with AI and IoT to develop smarter, more secure decentralized applications (DApps), writing smart contract solutions on platforms like Ethereum, and exploring interactive VR/AR/XR experiences connected to the Metaverse.
 
 👯 I’m looking to collaborate on:
-Projects that bridge Blockchain and AI, especially those that focus on Web 3.0 and creating trustless systems. Also, if you’re working on anything related to IoT, I’d love to collaborate!
+Projects that bridge Blockchain and AI, especially those that focus on Web 3.0, spatial computing (VR/XR/AR), and creating trustless, immersive systems. Also, if you’re working on anything related to IoT or Metaverse infrastructure, I’d love to collaborate!
 
 🤝 I’m looking for help with:
-Scaling decentralized applications (DApps) and integrating more advanced AI models to enhance user experience. Also, any guidance on IoT device connectivity and network optimization would be amazing.
+Scaling decentralized applications (DApps) and integrating more advanced AI models to enhance user experience. Also, any guidance on IoT device connectivity, network optimization, and building performant VR/XR/AR workflows would be amazing.
 
 🌱 I’m currently learning:
-New Blockchain protocols, advanced AI techniques (like reinforcement learning), and more about IoT ecosystems. I’m also diving deeper into decentralized finance (DeFi) and exploring the Web 3.0 landscape.
+New Blockchain protocols, advanced AI techniques (like reinforcement learning), and more about IoT ecosystems. I’m also diving deeper into decentralized finance (DeFi), Web 3.0, and how VR, XR, and AR shape the Metaverse.
 
 💬 Ask me about:
-How Blockchain can revolutionize industries, the role of AI in building decentralized systems, or integrating IoT devices into secure ecosystems. I’m always open to discuss emerging technologies!
+How Blockchain can revolutionize industries, the role of AI in building decentralized systems, integrating IoT devices into secure ecosystems, or how VR/XR/AR and the Metaverse fit into next-gen apps. I’m always open to discuss emerging technologies!
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:msaudkhan18@gmail.com) 
